@@ -12,3 +12,9 @@ Ben Bot is an entertainment bot developed by Ben Network. It is designed to prov
 ### **Getting Started**
 - [Installation](https://github.com/Ben-Network/Ben-Bot/wiki/Installation)
 - [Configuration](https://github.com/Ben-Network/Ben-Bot/wiki/Configuration)
+- [Commands](https://github.com/Ben-Network/Ben-Bot/wiki/Commands)
+- [Troubleshooting](https://github.com/Ben-Network/Ben-Bot/wiki/Troubleshooting)
+- [Contributing](https://github.com/Ben-Network/Ben-Bot/wiki/Contributing)
+
+### **Credits**
+General contributions to the project are given by GitHub's blame feature, and honorable mentions are posted on the *README.md*
