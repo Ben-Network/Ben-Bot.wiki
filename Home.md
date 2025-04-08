@@ -10,6 +10,5 @@ Ben Bot is an entertainment bot developed by Ben Network. It is designed to prov
 - Configurable modes: production, debug, and interactive.
 
 ### **Getting Started**
-- Installation
-- Configuration
-- Usage
+- [Installation](https://github.com/Ben-Network/Ben-Bot/wiki/Installation)
+- [Configuration](https://github.com/Ben-Network/Ben-Bot/wiki/Configuration)
