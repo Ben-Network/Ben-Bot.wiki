@@ -1,6 +1,9 @@
 ### **Prerequisites**
 1. **Node.js**: Ensure you have Node.js (v16 or higher) installed. Download it from [nodejs.org](https://nodejs.org/).
 2. **MySQL**: A MySQL database is required for storing keywords and actions. Install it from [mysql.com](https://www.mysql.com/).
+   - **Optional**: Install **phpMyAdmin** for easier database management.
+      - Follow this guide for installing MySQL and phpMyAdmin on Ubuntu: [How To Install and Secure phpMyAdmin on Ubuntu](https://www.digitalocean.com/community/tutorials/how-to-install-and-secure-phpmyadmin-on-ubuntu).
+      - **Important**: Avoid using phpMyAdmin instances provided by cPanel or other web-hosted platforms, as they may lack required extensions for full functionality.
 3. **Discord Bot**: Create a bot on the [Discord Developer Portal](https://discord.com/developers/applications).
 
 ### **Steps**
