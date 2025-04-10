@@ -1,5 +1,6 @@
 ### **Ben Bot**
-Ben Bot is an entertainment bot developed by Ben Network. It is designed to provide interactive features, manage commands, and handle activations based on user input. The bot supports multiple modes, including production, debug, and interactive modes, and integrates with MySQL for data storage and caching.
+Ben Bot is an entertainment bot developed by Ben Network. It is designed to provide interactive features, manage commands, and handle activations based on user input. The bot supports multiple modes, including production, debug, and interactive modes, and integrates with MySQL for data storage and caching.   
+This wiki is for developers/people who are self-hosting the Ben Bot. If you are using our cloud hosted version of Ben, these pages will not be useful to you.
 
 ### **Features**
 - **Slash Commands**: User and admin commands for managing bot behavior.

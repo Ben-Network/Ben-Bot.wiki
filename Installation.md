@@ -42,6 +42,12 @@
    npm start
    ```
 
+6. Invite the bot:
+Generate an invite link [here](https://kindkid27.github.io/Join-Bot-Invite-Generator/#521875611201).   
+Follow the instructions [here](https://github.com/brockbreacher/Join-Bot-Invite-Generator/blob/main/README.md#instructions) on how to get your bot's user ID.   
+This is a tool created by [brockbreacher](https://github.com/brockbreacher) on GitHub, here is his [repo](https://github.com/brockbreacher/Join-Bot-Invite-Generator), here is my [modified version](https://github.com/kindkid27/Join-Bot-Invite-Generator/).   
+I've created a PR on his repo, and if it's accepted I will edit this to go to his link instead.
+
 ### **Testing the Setup**
 - Use the `/create` command to add a keyword.
 - Test the bot by sending a message containing the keyword.
