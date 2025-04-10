@@ -21,3 +21,19 @@ Use the `/delete` command:
 ```bash
 /delete keyword="hello"
 ```
+
+### **Examples**
+1. **Text Response**:
+   ```bash
+   /create keyword="greet" actiontype="txt" actioncontent="Welcome to the server!"
+   ```
+
+2. **Local File**:
+   ```bash
+   /create keyword="cat" actiontype="file" actioncontent="images/cat.jpg"
+   ```
+
+3. **Web File**:
+   ```bash
+   /create keyword="docs" actiontype="url" actioncontent="https://example.com/document.pdf"
+   ```

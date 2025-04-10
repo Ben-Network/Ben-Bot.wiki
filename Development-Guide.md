@@ -23,8 +23,8 @@ The project is organized into the following key directories:
 - **commands**: Contains all slash commands for the bot.
 - **events**: Event handlers for Discord events (e.g., `messageCreate`).
 - **modes**: Mode-specific behavior (e.g., production, debug, interactive).
-- **resources**: This was left over from when we used Discord Bot Maker, we kept it for old times sake.
-  - **scripts**: Utility scripts for logging, database operations, cache management, etc.
+- **resources**: Contains utility scripts for logging, database operations, cache management, etc.
+  - **scripts**: Includes tools for logging, database operations, and cache management.
   - **cache**: Stores cache files and analytics.
 
 ---
@@ -67,7 +67,7 @@ success('This operation was successful!');
 ```
 
 ### **Configuration**
-Logging behavior is controlled via .env:
+Logging behavior is controlled via `.env`:
 ```properties
 LOG_TO_CONSOLE="true"
 LOG_TO_FILE="false"
@@ -134,7 +134,7 @@ module.exports = {
 
 ## **Command Development**
 
-Commands are stored in the commands directory. Each command is a module that exports a `SlashCommandBuilder` object and an `execute` function.
+Commands are stored in the `commands` directory. Each command is a module that exports a `SlashCommandBuilder` object and an `execute` function.
 
 ### **Structure**
 ```javascript
@@ -152,7 +152,7 @@ module.exports = {
 ```
 
 ### **Adding a Command**
-1. Create a new file in the commands directory.
+1. Create a new file in the `commands` directory.
 2. Define the command using the structure above.
 3. The bot will automatically load and deploy the command.
 
@@ -160,7 +160,7 @@ module.exports = {
 
 ## **Event Handling**
 
-Event handlers are stored in the events directory. Each event module exports a `name` and an `execute` function.
+Event handlers are stored in the `events` directory. Each event module exports a `name` and an `execute` function.
 
 ### **Structure**
 ```javascript
@@ -173,7 +173,7 @@ module.exports = {
 ```
 
 ### **Adding an Event**
-1. Create a new file in the events directory.
+1. Create a new file in the `events` directory.
 2. Define the event using the structure above.
 3. The bot will automatically register the event.
 
@@ -196,7 +196,7 @@ Modes are managed in `#file:modeConfig.js`. Each mode has specific behavior:
 
 ## **Environment Variables**
 
-The bot uses a .env file for configuration. Below are the key variables:
+The bot uses a `.env` file for configuration. Below are the key variables:
 
 | Variable         | Description                                                                 |
 |-------------------|----------------------------------------------------------------------------|
@@ -217,7 +217,7 @@ The bot uses a .env file for configuration. Below are the key variables:
 ## **Best Practices**
 
 1. **Use the Logger**: Always use the logging system for consistent and detailed logs.
- - An exception to this is when you want it to look pretty, and it's really useful to have throughout all the modes, such as the startup messages. In those cases you'd use chalk.
+   - An exception to this is when you want it to look pretty, and it's really useful to have throughout all the modes, such as the startup messages. In those cases, you'd use chalk.
 2. **Validate Inputs**: Ensure all inputs are validated to prevent errors.
 3. **Follow the Structure**: Adhere to the project structure for commands, events, and scripts.
 4. **Test in Debug Mode**: Use `BOT_MODE="debug"` for testing new features.
