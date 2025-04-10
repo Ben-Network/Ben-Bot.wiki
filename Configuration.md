@@ -1,20 +1,20 @@
 ### **Environment Variables**
 The bot uses a .env file for configuration. Below are the key variables:
 
-| Variable         | Description                                                                 |
-|-------------------|-----------------------------------------------------------------------------|
-| `HOST`           | MySQL database host.                                                       |
-| `USER`           | MySQL username.                                                           |
-| `PASSWORD`       | MySQL password.                                                           |
-| `DATABASE`       | MySQL database name.                                                      |
-| `TABLE`          | MySQL table for storing keywords and actions.                             |
+| Variable         | Description                                                               |
+|------------------|---------------------------------------------------------------------------|
+| `BENBOT_HOST`    | MySQL database host.                                                      |
+| `BENBOT_USER`    | MySQL username.                                                           |
+| `BENBOT_PASSWORD`| MySQL password.                                                           |
+| `BENBOT_DATABASE`| MySQL database name.                                                      |
+| `BENBOT_TABLE`   | MySQL table for storing keywords and actions.                             |
 | `BOTTOKEN`       | Discord bot token.                                                        |
 | `BOTID`          | Discord bot ID.                                                           |
-| `OWNERID`        | Discord user ID of the bot owner.                                          |
-| `BOT_MODE`       | Bot mode: `production`, `debug`, or `interactive`.                         |
-| `LOG_TO_CONSOLE` | Enable/disable logging to console (`true`/`false`).                        |
-| `LOG_TO_FILE`    | Enable/disable logging to a file (`true`/`false`).                         |
-| `HALT_ON_ERROR`  | Halt execution on critical errors (`true`/`false`).                        |
+| `OWNERID`        | Discord user ID of the bot owner.                                         |
+| `BOT_MODE`       | Bot mode: `production`, `debug`, or `interactive`.                        |
+| `LOG_TO_CONSOLE` | Enable/disable logging to console (`true`/`false`).                       |
+| `LOG_TO_FILE`    | Enable/disable logging to a file (`true`/`false`).                        |
+| `HALT_ON_ERROR`  | Halt execution on critical errors (`true`/`false`).                       |
 | `LOG_FILE`       | Path to the log file.                                                     |
 
 ---

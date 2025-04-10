@@ -199,12 +199,12 @@ Modes are managed in `#file:modeConfig.js`. Each mode has specific behavior:
 The bot uses a `.env` file for configuration. Below are the key variables:
 
 | Variable         | Description                                                                 |
-|-------------------|----------------------------------------------------------------------------|
-| `HOST`           | MySQL database host.                                                        |
-| `USER`           | MySQL username.                                                             |
-| `PASSWORD`       | MySQL password.                                                             |
-| `DATABASE`       | MySQL database name.                                                        |
-| `TABLE`          | MySQL table for storing keywords and actions.                               |
+|------------------|-----------------------------------------------------------------------------|
+| `BENBOT_HOST`    | MySQL database host.                                                        |
+| `BENBOT_USER`    | MySQL username.                                                             |
+| `BENBOT_PASSWORD`| MySQL password.                                                             |
+| `BENBOT_DATABASE`| MySQL database name.                                                        |
+| `BENBOT_TABLE`   | MySQL table for storing keywords and actions.                               |
 | `BOTTOKEN`       | Discord bot token.                                                          |
 | `BOTID`          | Discord bot ID.                                                             |
 | `OWNERID`        | Discord user ID of the bot owner.                                           |
